@@ -18,7 +18,7 @@ The **Semantic Book Recommender** leverages the power of Semantic Web Technologi
 
 ## 🖼️ Screenshots
 
-![Semantic Recommender](assets/semantic_recommender.png)
+![Semantic Recommender](media/web_interface.png)
 *Figure 1: User interface displaying personalized semantic book recommendations based on knowledge graphs.*
 
 ## 🗂️ Project Structure
