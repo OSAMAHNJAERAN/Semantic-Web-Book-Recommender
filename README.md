@@ -1,4 +1,6 @@
-# 📚 Semantic Book Recommender
+﻿# 📚 Semantic Book Recommender
+
+### 📘 Course Project: TSW6223-SEMANTIC WEB TECHNOLOGY
 
 [![Tech: Web](https://img.shields.io/badge/Stack-Web_Technologies-E34F26?style=for-the-badge&logo=html5)]()
 [![Course: Semester 4](https://img.shields.io/badge/Course-Semester_4-blueviolet?style=for-the-badge)]()
